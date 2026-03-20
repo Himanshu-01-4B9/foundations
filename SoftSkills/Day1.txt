@@ -1,0 +1,6 @@
+Today, I set up my development environment. 
+I installed the Java Development Kit version 21 and Python 3.12. 
+I configured VS Code with the necessary extensions. 
+I successfully wrote and executed my first program in both languages to verify the installation. 
+I learned that Java requires a strict class structure and semicolons
+ whereas Python is cleaner and dynamically typed.

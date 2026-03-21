@@ -1,0 +1,7 @@
+"Today, I implemented dynamic user input in both environments.
+ In Java, I instantiated a Scanner object to read from the standard input stream.
+  I had to be extremely careful with memory allocation
+  ensuring I used int for the semester and String for the text. 
+  In Python, I built a grade calculator. 
+  Because Python's standard input function returns strings
+  I had to perform explicit type casting to convert the data into integers before executing my arithmetic operations."

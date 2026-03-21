@@ -1,3 +1,4 @@
+
 import java.util.*;
 
 public class collegeidprinter {
@@ -23,6 +24,7 @@ public class collegeidprinter {
         System.out.println("your age :" + age);
         System.out.println("your semester :" + sem);
         System.out.println("your college name is :" + collegename);
+        sc.close();
     }
     
 }
